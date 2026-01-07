@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LAVARIX-FASHION</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+</head>
+<body>
+<div class="main-wrapper" id="app">
+    <nav class="navbar">
+    <div class="logo" id="logoBtn">
+        LAVARIX
+    </div>
+    <div class="search-container">
+        <input type="text" class="search-input" id="searchInput" placeholder="Search for products...">
+    </div>
+    <div class="nav-buttons">
+        <button class="nav-btn filter-btn" id="filterBtn">🔍 Filter</button> 
+        <button class="nav-btn login-btn" id="loginBtn">Login</button>
+        <button class="nav-btn dashboard-btn" id="dashboardBtn" style="display: none;">📊 Dashboard</button>
+         <button class="nav-btn cart-btn" id="cartBtn"> 🛒 Cart <span class="cart-count" id="cartCount">0</span> </button>
+     <button id="theme-toggle" class="theme-btn">
+      <i class="fas fa-moon"></i>
+    </button>
+
+    </div>
+   </nav>
+   <div class="page-container">
+    <div class="filter-panel" id="filterPanel">
+     <div class="filter-title">
+      Filter by Category
+     </div>
+     <div class="filter-options" id="filterOptions"></div>
+    </div>
+    <div id="mainContent">
+     <div class="loading" id="loading">
+      <div class="loading-spinner"></div> Loading amazing products...
+     </div>
+     <div class="products-grid" id="productsGrid"></div>
+    </div>
+   </div><!-- Auth Modal -->
+   <div class="modal" id="authModal">
+    <div class="modal-content">
+     <div id="loginForm">
+      <h2 class="modal-header">Welcome Back!</h2>
+      <div class="form-group"><label class="form-label" for="loginEmail">Email</label> <input type="email" class="form-input" id="loginEmail" placeholder="your@email.com" required>
+      </div>
+      <div class="form-group"><label class="form-label" for="loginPassword">Password</label> <input type="password" class="form-input" id="loginPassword" placeholder="Enter your password" required>
+      </div><button class="form-btn primary-btn" id="loginSubmitBtn">Login</button> <button class="form-btn secondary-btn" id="closeAuthModal">Cancel</button>
+      <div class="toggle-auth" id="showRegister">
+       Don't have an account? Register here
+      </div>
+     </div>
+     <div id="registerForm" style="display: none;">
+      <h2 class="modal-header">Create Account</h2>
+      <div class="form-group"><label class="form-label" for="registerUsername">Username</label> <input type="text" class="form-input" id="registerUsername" placeholder="Choose a username" required>
+      </div>
+      <div class="form-group"><label class="form-label" for="registerEmail">Email</label> <input type="email" class="form-input" id="registerEmail" placeholder="your@email.com" required>
+      </div>
+      <div class="form-group"><label class="form-label" for="registerPassword">Password</label> <input type="password" class="form-input" id="registerPassword" placeholder="Create a password" required>
+      </div><button class="form-btn primary-btn" id="registerSubmitBtn">Register</button> <button class="form-btn secondary-btn" id="closeRegisterModal">Cancel</button>
+      <div class="toggle-auth" id="showLogin">
+       Already have an account? Login here
+      </div>
+     </div>
+    </div>
+   </div>
+  </div>
+  <script src="script.js"></script>
+ </body>
+</html>
